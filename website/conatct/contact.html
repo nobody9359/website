@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Your Website Name</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <h1>Contact Us</h1>
+        <p>We'd love to hear from you. Fill out the form or use the alternative methods below.</p>
+    </header>
+
+    <div class="contact-container">
+        
+        <section class="contact-form-section">
+            <h2>Send Us a Message</h2>
+            <form action="submit_form.php" method="POST" class="contact-form">
+                
+                <div class="form-group">
+                    <label for="name">Your Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject">
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">Send Message</button>
+                
+                <p class="privacy-note">We respect your privacy and will only use your email to respond to your inquiry.</p>
+            </form>
+        </section>
+
+        <section class="contact-details-section">
+            <h2>Our Details & Location</h2>
+            
+            <div class="detail-box">
+                <h3><i class="fas fa-envelope"></i> Email Us</h3>
+                <p>General Inquiries: <a href="mailto:info@yourwebsite.com">info@yourwebsite.com</a></p>
+                <p>Support: <a href="mailto:support@yourwebsite.com">support@yourwebsite.com</a></p>
+            </div>
+
+            <div class="detail-box">
+                <h3><i class="fas fa-phone"></i> Call Us</h3>
+                <p>Phone: <a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+                <p>Hours: Mon - Fri, 9:00 AM - 5:00 PM EST</p>
+            </div>
+            
+            <div class="detail-box">
+                <h3><i class="fas fa-map-marker-alt"></i> Visit Us</h3>
+                <address>
+                    Your Company Name<br>
+                    123 Business Way, Suite 400<br>
+                    Anytown, CA 90210
+                </address>
+                <div class="map-placeholder">
+                    [Map of your location goes here]
+                </div>
+            </div>
+            
+            <div class="social-links">
+                <h3>Connect Online</h3>
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+
+        </section>
+
+    </div> </body>
+</html>
